@@ -1,0 +1,40 @@
+{
+  "packs": [
+    {
+      "id": "kogyo-hoso-01",
+      "title": "Kogyo Hoso — Bagian 1 (No. 1–20)",
+      "category": "Kogyo Hoso (Pengemasan Industri)",
+      "file": "data/batch-01.json"
+    },
+    {
+      "id": "kogyo-hoso-02",
+      "title": "Kogyo Hoso — Bagian 2 (No. 21–40)",
+      "category": "Kogyo Hoso (Pengemasan Industri)",
+      "file": "data/batch-02.json"
+    },
+    {
+      "id": "kogyo-hoso-03",
+      "title": "Kogyo Hoso — Bagian 3 (No. 41–60)",
+      "category": "Kogyo Hoso (Pengemasan Industri)",
+      "file": "data/batch-03.json"
+    },
+    {
+      "id": "kogyo-hoso-04",
+      "title": "Kogyo Hoso — Bagian 4 (No. 61–80)",
+      "category": "Kogyo Hoso (Pengemasan Industri)",
+      "file": "data/batch-04.json"
+    },
+    {
+      "id": "kogyo-hoso-05",
+      "title": "Kogyo Hoso — Bagian 5 (No. 81–100)",
+      "category": "Kogyo Hoso (Pengemasan Industri)",
+      "file": "data/batch-05.json"
+    },
+    {
+      "id": "kogyo-hoso-06",
+      "title": "Kogyo Hoso — Bagian 6 (No. 101–120)",
+      "category": "Kogyo Hoso (Pengemasan Industri)",
+      "file": "data/batch-06.json"
+    }
+  ]
+}

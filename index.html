@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Latihan Ujian Tahun Pertama</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <div class="brand">
+          <h1>Latihan Ujian Tahun Pertama</h1>
+        </div>
+        <button id="btn-reset" class="btn" type="button">Ulangi Paket</button>
+      </header>
+
+      <section class="controls-bar" aria-label="Pengaturan paket soal">
+        <select id="pack-select" aria-label="Pilih paket soal">
+          <option value="">Memuat daftar paket...</option>
+        </select>
+        <button id="btn-shuffle" class="btn" type="button">Acak: OFF</button>
+      </section>
+
+      <section class="toggles" aria-label="Pengaturan tampilan bantuan">
+        <label class="toggle-chip">
+          <input type="checkbox" id="toggle-reading" checked />
+          Bacaan (Romaji)
+        </label>
+        <label class="toggle-chip">
+          <input type="checkbox" id="toggle-translation" />
+          Terjemahan
+        </label>
+        <label class="toggle-chip">
+          <input type="checkbox" id="toggle-explanation" checked />
+          Pembahasan
+        </label>
+      </section>
+
+      <section class="progress-card" aria-label="Kemajuan latihan">
+        <div class="progress-meta">
+          <span id="progress-text">Soal 0 / 0</span>
+          <span id="score-text">Skor: 0</span>
+        </div>
+        <div class="progress-track">
+          <div id="progress-fill" class="progress-fill"></div>
+        </div>
+      </section>
+
+      <main id="quiz-view" class="question-card">
+        <div class="meta-row">
+          <span id="category-badge" class="badge">Paket</span>
+          <span id="q-id" class="q-num">#—</span>
+        </div>
+
+        <p id="statement" class="statement">Memuat soal...</p>
+        <p id="reading" class="reading hidden"></p>
+
+        <div id="translation-box" class="translation-box hidden">
+          <div id="translation-text"></div>
+          <div id="translation-note" class="translation-note hidden"></div>
+        </div>
+
+        <div id="image-slot" class="image-slot hidden">
+          <img id="question-image" src="" alt="" />
+          <div id="image-caption" class="image-caption"></div>
+        </div>
+
+        <div class="answer-grid">
+          <button id="btn-true" class="ans-btn true-btn" type="button">
+            ◯ Benar (1)
+          </button>
+          <button id="btn-false" class="ans-btn false-btn" type="button">
+            × Salah (2)
+          </button>
+        </div>
+
+        <div id="feedback" class="feedback hidden" role="status" aria-live="polite">
+          <strong id="feedback-title"></strong>
+          <p id="feedback-desc" style="margin: 6px 0 0;"></p>
+        </div>
+
+        <div class="footer-nav">
+          <button id="btn-prev" class="btn" type="button">← Sebelumnya</button>
+          <button id="btn-next" class="btn" type="button">Berikutnya →</button>
+        </div>
+      </main>
+
+      <section id="summary-view" class="summary-card hidden">
+        <h2>Latihan Selesai</h2>
+        <div id="final-score" class="score-big">0 / 0</div>
+        <p id="final-percent" style="color: var(--muted); margin-top: 0;"></p>
+        <button id="btn-review" class="btn" type="button">Lihat Ulang Soal</button>
+      </section>
+    </div>
+
+    <script type="module" src="js/app.js"></script>
+  </body>
+</html>
